@@ -28,7 +28,7 @@ const app = express();
 
 // ENV
 const PORT = process.env.PORT || 3000;
-const REDIRECT_STATUS = Number(process.env.REDIRECT_STATUS) || 302; // 301 hoặc 302
+const REDIRECT_STATUS = Number(process.env.REDIRECT_STATUS) || 301; // 301 hoặc 302
 const PERSIST_QUERY = String(process.env.PERSIST_QUERY || "true").toLowerCase() === "true";
 const TRUST_PROXY = String(process.env.TRUST_PROXY || "false").toLowerCase() === "true";
 
